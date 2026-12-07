@@ -1,0 +1,3 @@
+# Checkpoints
+
+**No PyTorch weights were prepared for this repo.** Expected: a `fcw_zoo.StreamGRU` state_dict. Searched on 7 Dec 2026: `eval/fcw/ckpt_local/`, the local models folder (`fcw/models`, `fcw/export`), the external drive's project folders by file name (horizons, student_vits, zwager, gru, riskprop, naive) and the cloud-drive checkpoint listing (`DRIVE_CHECKPOINTS_LISTING.txt`: only nuScenes, world-model and `*/student_stage1.pt` JEPA-pretrain files are listed). Nothing matched, so no fp16 slimming or output check was possible. The earlier model-zoo repo says these weights 'exist only on a cloud drive'; they are not in the checkpoint listing the coordinator provided, so the Drive location needs to be confirmed (unverified).
